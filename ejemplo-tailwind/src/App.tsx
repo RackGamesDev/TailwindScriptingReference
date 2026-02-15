@@ -1,4 +1,4 @@
-import React from 'react';
+//import React from 'react';
 import './App.css';
 import UsoTailwind1 from './components/UsoTailwind1.tsx';
 
